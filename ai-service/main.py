@@ -67,7 +67,7 @@ app = FastAPI(title="EcoLoop AI Classifier")
 # CORS = lets your website (a different address) call this API
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000","http://localhost:3001", "http://127.0.0.1:3001","http://localhost:3002", "http://127.0.0.1:3002"],  # add your real site URL later
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000","http://localhost:3001", "http://127.0.0.1:3001","http://localhost:3002", "http://127.0.0.1:3002","https://ecoloop-delta-two.vercel.app"],  # add your real site URL later
     allow_methods=["GET", "POST"],
     allow_headers=["*"],
 )
